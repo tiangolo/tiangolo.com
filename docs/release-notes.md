@@ -30,6 +30,7 @@
 
 ### Internal
 
+* 🔨 Delete `issue-manager` workflow. PR [#277](https://github.com/tiangolo/tiangolo.com/pull/277) by [@YuriiMotov](https://github.com/YuriiMotov).
 * 🔒️ Generate GH actions workflow lockfile and bump Zizmor. PR [#271](https://github.com/tiangolo/tiangolo.com/pull/271) by [@YuriiMotov](https://github.com/YuriiMotov).
 * ⬆️ Bump setup-uv action to 10.0.1. PR [#254](https://github.com/tiangolo/tiangolo.com/pull/254) by [@YuriiMotov](https://github.com/YuriiMotov).
 * ⬆ Bump pyjwt from 2.13.0 to 2.15.0. PR [#260](https://github.com/tiangolo/tiangolo.com/pull/260) by [@dependabot[bot]](https://github.com/apps/dependabot).
