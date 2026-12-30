@@ -30,6 +30,7 @@
 
 ### Internal
 
+* ⬆ Bump filelock from 3.25.0 to 4.3.0. PR [#276](https://github.com/tiangolo/tiangolo.com/pull/276) by [@dependabot[bot]](https://github.com/apps/dependabot).
 * ⬆ Bump the python-packages group across 1 directory with 13 updates. PR [#275](https://github.com/tiangolo/tiangolo.com/pull/275) by [@dependabot[bot]](https://github.com/apps/dependabot).
 * 🔨 Delete `issue-manager` workflow. PR [#277](https://github.com/tiangolo/tiangolo.com/pull/277) by [@YuriiMotov](https://github.com/YuriiMotov).
 * 🔒️ Generate GH actions workflow lockfile and bump Zizmor. PR [#271](https://github.com/tiangolo/tiangolo.com/pull/271) by [@YuriiMotov](https://github.com/YuriiMotov).
