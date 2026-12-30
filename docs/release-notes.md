@@ -6,6 +6,7 @@
 
 ### Docs
 
+* 🎨 Use the Zensical modern theme for docs. PR [#270](https://github.com/tiangolo/tiangolo.com/pull/270) by [@tiangolo](https://github.com/tiangolo).
 * 🐛 Use buttons for Termynal controls. PR [#239](https://github.com/tiangolo/tiangolo.com/pull/239) by [@tiangolo](https://github.com/tiangolo).
 * 🐛 Prevent Termynal controls from scrolling. PR [#236](https://github.com/tiangolo/tiangolo.com/pull/236) by [@tiangolo](https://github.com/tiangolo).
 * 📝 Add docs about environment variables and virtual environments. PR [#235](https://github.com/tiangolo/tiangolo.com/pull/235) by [@tiangolo](https://github.com/tiangolo).
@@ -29,6 +30,13 @@
 
 ### Internal
 
+* ⬆ Bump the github-actions group across 1 directory with 10 updates. PR [#274](https://github.com/tiangolo/tiangolo.com/pull/274) by [@dependabot[bot]](https://github.com/apps/dependabot).
+* ⬆ Bump anyio from 4.12.1 to 4.14.2. PR [#257](https://github.com/tiangolo/tiangolo.com/pull/257) by [@dependabot[bot]](https://github.com/apps/dependabot).
+* ⬆ Bump urllib3 from 2.7.0 to 2.8.0. PR [#258](https://github.com/tiangolo/tiangolo.com/pull/258) by [@dependabot[bot]](https://github.com/apps/dependabot).
+* ⬆ Bump filelock from 3.25.0 to 4.3.0. PR [#276](https://github.com/tiangolo/tiangolo.com/pull/276) by [@dependabot[bot]](https://github.com/apps/dependabot).
+* ⬆ Bump the python-packages group across 1 directory with 13 updates. PR [#275](https://github.com/tiangolo/tiangolo.com/pull/275) by [@dependabot[bot]](https://github.com/apps/dependabot).
+* 🔨 Delete `issue-manager` workflow. PR [#277](https://github.com/tiangolo/tiangolo.com/pull/277) by [@YuriiMotov](https://github.com/YuriiMotov).
+* 🔒️ Generate GH actions workflow lockfile and bump Zizmor. PR [#271](https://github.com/tiangolo/tiangolo.com/pull/271) by [@YuriiMotov](https://github.com/YuriiMotov).
 * ⬆️ Bump setup-uv action to 10.0.1. PR [#254](https://github.com/tiangolo/tiangolo.com/pull/254) by [@YuriiMotov](https://github.com/YuriiMotov).
 * ⬆ Bump pyjwt from 2.13.0 to 2.15.0. PR [#260](https://github.com/tiangolo/tiangolo.com/pull/260) by [@dependabot[bot]](https://github.com/apps/dependabot).
 * 👷 Migrate automatic labels to Latest Changes. PR [#253](https://github.com/tiangolo/tiangolo.com/pull/253) by [@tiangolo](https://github.com/tiangolo).

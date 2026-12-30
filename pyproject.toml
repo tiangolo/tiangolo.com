@@ -10,17 +10,17 @@ dev = [
     { include-group = "github-actions" },
     "pre-commit>=4.6.1,<5.0.0",
     "prek>=0.4.11",
-    "zizmor>=1.28.0",
+    "zizmor>=1.32.0",
 ]
 docs = [
-    "cairosvg==2.9.0",
-    "griffe-typingdoc==0.3.1",
-    "griffe-warnings-deprecated==1.1.1",
+    "cairosvg==2.9.1",
+    "griffe-typingdoc==0.3.2",
+    "griffe-warnings-deprecated==1.1.2",
     "mdx-include>=1.4.1,<2.0.0",
     "mkdocstrings[python]>=1.0.6",
-    "pillow==12.3.0",
+    "pillow==13.0.0",
     "pyyaml>=5.3.1,<7.0.0",
-    "typer==0.27.0",
+    "typer==0.29.2",
     "zensical>=0.0.51",
 ]
 github-actions = [
