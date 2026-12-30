@@ -30,6 +30,7 @@
 
 ### Internal
 
+* ⬆ Bump the github-actions group across 1 directory with 10 updates. PR [#274](https://github.com/tiangolo/tiangolo.com/pull/274) by [@dependabot[bot]](https://github.com/apps/dependabot).
 * ⬆ Bump anyio from 4.12.1 to 4.14.2. PR [#257](https://github.com/tiangolo/tiangolo.com/pull/257) by [@dependabot[bot]](https://github.com/apps/dependabot).
 * ⬆ Bump urllib3 from 2.7.0 to 2.8.0. PR [#258](https://github.com/tiangolo/tiangolo.com/pull/258) by [@dependabot[bot]](https://github.com/apps/dependabot).
 * ⬆ Bump filelock from 3.25.0 to 4.3.0. PR [#276](https://github.com/tiangolo/tiangolo.com/pull/276) by [@dependabot[bot]](https://github.com/apps/dependabot).
