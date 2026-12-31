@@ -6,6 +6,7 @@
 
 ### Docs
 
+* 📝 Clarify the contributing guidelines for PRs, docs fixes, and dependency changes. PR [#278](https://github.com/tiangolo/tiangolo.com/pull/278) by [@tiangolo](https://github.com/tiangolo).
 * 🎨 Use the Zensical modern theme for docs. PR [#270](https://github.com/tiangolo/tiangolo.com/pull/270) by [@tiangolo](https://github.com/tiangolo).
 * 🐛 Use buttons for Termynal controls. PR [#239](https://github.com/tiangolo/tiangolo.com/pull/239) by [@tiangolo](https://github.com/tiangolo).
 * 🐛 Prevent Termynal controls from scrolling. PR [#236](https://github.com/tiangolo/tiangolo.com/pull/236) by [@tiangolo](https://github.com/tiangolo).
