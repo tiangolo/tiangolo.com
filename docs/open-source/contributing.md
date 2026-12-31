@@ -14,9 +14,9 @@ Explain what you want to achieve, what you want to solve, and what you have in m
 
 There's a chance that there's a way to solve it already, or that there are other plans about it that should be considered first.
 
-After that, if one of the team members asks you, you can create a PR with your proposed solution.
+Only open a PR if a team member explicitly asks you to. Link to their comment in the PR description.
 
-Make sure to check that it's a team member asking you and not simply another user.
+Please report typos, grammar issues, broken links, and other small docs improvements in GitHub Discussions. If there's a pinned docs thread, leave a comment there. Don't open a PR for these fixes.
 
 ## Developing
 
@@ -52,9 +52,9 @@ $ bash scripts/test.sh
 
 ## Dependencies
 
-Note that PRs from non-team members are not allowed to modify `pyproject.toml` or `uv.lock`, to prevent supply chain risk.
+To reduce supply chain risks, only team members can change dependency files in a PR. These include `pyproject.toml`, `uv.lock`, `package.json`, and `bun.lock`.
 
-If you would like to add a new dependency, create a new Discussion to explain why.
+If you need to add or change a dependency, start a Discussion and explain why.
 
 ## Docs
 
